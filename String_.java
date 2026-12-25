@@ -4,7 +4,10 @@ public class String_ {
         String name2 = "Pradnyesh";
 
         String n = new String(); // this is what actually happens behind the scenes
-        n = "Prashant";
+        n = "Pradnyesh";
+
+        String n2 = new String("Pradnyesh");
+
         System.out.println(n); 
         System.out.println(n.indexOf("as")); 
         System.out.println(n.charAt(3));
@@ -15,6 +18,8 @@ public class String_ {
         System.out.println(name2);
         System.out.println(System.identityHashCode(name));
         System.out.println(System.identityHashCode(name2));
+        System.out.println(System.identityHashCode(n));
+        System.out.println(System.identityHashCode(n2));
 
     }
 }
