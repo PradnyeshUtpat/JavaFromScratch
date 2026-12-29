@@ -12,6 +12,8 @@ public class Inheritance {
         System.out.println(obj.num);
         System.out.println(r1+" "+r2);
         System.out.println(r3+" "+r4);
+        Calc obj2 = new AdvCalc();
+        obj2.add(4,5);
     }
 }
 

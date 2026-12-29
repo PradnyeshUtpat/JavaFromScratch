@@ -40,83 +40,91 @@ Now you start with classes, objects, and constructors.
 25. `Method.java`
 26. `Method_Overloading.java`
 27. `Constructor.java`
-28. `Array_of_Objects.java`
-29. `AnonymousObject.java`
+28. `Calculator_class.java`
+29. `Array_of_Objects.java`
+30. `AnonymousObject.java`
 
 ### **Phase 5: Memory Management & Static Keyword**
 Understand how Java manages memory (Stack vs Heap) and the `static` keyword.
-30. `StackHeapDemo.java`
-31. `static_var.java`
-32. `static_Method.java`
-33. `static_Block.java`
+31. `StackHeapDemo.java`
+32. `static_var.java`
+33. `static_Method.java`
+34. `static_Block.java`
 
 ### **Phase 6: OOP - Core Concepts**
 Go deeper into inheritance, encapsulation, and polymorphism.
-34. `Encapsulation.java`
-35. `thisKeyword.java`
-36. `NeedForThis.java`
-37. `Inheritance.java`
-38. `Multilevel_Inheritance.java`
-39. `TypesOfInheritance.java`
-40. `ThisSuper.java`
-41. `MethodOverriding.java`
-42. `DynamicMethodDispatch.java`
-43. `UpcastDowncast.java`
-44. `ClassUpcastDowncast.java`
+35. `Encapsulation.java`
+36. `thisKeyword.java`
+37. `NeedForThis.java`
+38. `Inheritance.java`
+39. `Multilevel_Inheritance.java`
+40. `TypesOfInheritance.java`
+41. `InheritanceTricky.java`
+42. `ThisSuper.java`
+43. `MethodOverriding.java`
+44. `DynamicMethodDispatch.java`
+45. `ThisSuperDynamicDispatchDemo.java`
+46. `UpcastDowncast.java`
+47. `ClassUpcastDowncast.java`
 
 ### **Phase 7: Packages, Access Modifiers, and Advanced Keywords**
 Learn how to organize code and control access.
-45. `CalculatorPackage/BasicCalculator.java` & `CalculatorPackage/AdvancedCalculator.java` (Helper classes for packages)
-46. `PackageJava.java`
-47. `AccessModifiers.java`
-48. `FinalKeyword.java`
-49. `ObjectClass.java`
-50. `WrapperClasses.java`
+48. `CalculatorPackage/BasicCalculator.java` & `CalculatorPackage/AdvancedCalculator.java` (Helper classes for packages)
+49. `PackageJava.java`
+50. `AccessModifiers.java`
+51. `FinalKeyword.java`
+52. `ObjectClass.java`
+53. `WrapperClasses.java`
 
 ### **Phase 8: Abstraction, Interfaces & Inner Classes**
 Master abstraction and nested classes.
-51. `AbstractKeyword.java`
-52. `InterfacePlayground.java`
-53. `InterfacePlayground2.java`
-54. `InterfaceConceptsDemo.java`
-55. `InnerClass.java`
-56. `AnonymousInnerClass.java`
-57. `AbstractAnonymousInnerClass.java`
+54. `AbstractKeyword.java`
+55. `InterfacePlayground.java`
+56. `InterfacePlayground2.java`
+57. `InterfaceConceptsDemo.java`
+58. `InterfaceCompleteGuide.java`
+59. `InnerClass.java`
+60. `AnonymousInnerClass.java`
+61. `AbstractAnonymousInnerClass.java`
 
 ### **Phase 9: Generics**
 Revise how to create reusable, type-safe code.
-58. `Generics/Generics.java`
-59. `Generics/GenericBasic.java`
-60. `Generics/GenericMethod.java`
-61. `Generics/StaticGenericMethod.java`
-62. `Generics/BoundedGeneric.java`
-63. `Generics/KeyValueGeneric.java`
-64. `Generics/genInterface.java`
-65. `Generics/GenericInterface1.java`
-66. `Generics/GenericInterface2.java`
+62. `Generics/Generics.java`
+63. `Generics/GenericBasic.java`
+64. `Generics/GenericMethod.java`
+65. `Generics/StaticGenericMethod.java`
+66. `Generics/BoundedGeneric.java`
+67. `Generics/KeyValueGeneric.java`
+68. `Generics/genInterface.java`
+69. `Generics/GenericInterface1.java`
+70. `Generics/GenericInterface2.java`
 
 ### **Phase 10: Collections Framework**
 Learn Java's built-in data structures.
-67. `Collections/Arraylist.java`
-68. `Collections/Linkedlist.java`
-69. `Collections/Vectors.java`
-70. `Collections/Sets.java`
-71. `Collections/Hashset.java`
-72. `Collections/Maps.java`
+71. `Collections/Arraylist.java`
+72. `Collections/Linkedlist.java`
+73. `Collections/Vectors.java`
+74. `Collections/Stacks.java`
+75. `Collections/Sets.java`
+76. `Collections/Hashset.java`
+77. `Collections/Maps.java`
+78. `Collections/NeedForHashOverride.java`
+79. `Collections/Treemap.java`
 
 ### **Phase 11: Sorting Objects**
 Learn how to compare and sort custom objects.
-73. `ComparableAndComparator/ComparableDemo.java`
-74. `ComparableAndComparator/ComparatorSort.java`
-75. `ComparableAndComparator/ComparatorClassSort.java`
+80. `ComparableAndComparator/ComparableDemo.java`
+81. `ComparableAndComparator/ComparablePlayground.java`
+82. `ComparableAndComparator/ComparatorSort.java`
+83. `ComparableAndComparator/ComparatorClassSort.java`
 
 ### **Phase 12: Functional Programming (Streams API)**
 Modern Java features for functional-style operations on streams of elements.
-76. `StreamsAPI/StreamsForEach.java`
-77. `StreamsAPI/StreamFilter.java`
-78. `StreamsAPI/StreamClassFilter.java`
-79. `StreamsAPI/StreamsMap.java`
-80. `StreamsAPI/StreamsCollect.java`
+84. `StreamsAPI/StreamsForEach.java`
+85. `StreamsAPI/StreamFilter.java`
+86. `StreamsAPI/StreamClassFilter.java`
+87. `StreamsAPI/StreamsMap.java`
+88. `StreamsAPI/StreamsCollect.java`
 
 ### **Phase 13: Capstone / Practice Project**
-81. Finish by reviewing the code in the `Project/QuizService/` directory to see how multiple concepts are tied together.
+89. Finish by reviewing the code in the `Project/QuizService/` directory to see how multiple concepts are tied together.

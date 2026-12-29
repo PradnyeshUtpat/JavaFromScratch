@@ -43,7 +43,7 @@ public class thisKeyword {
     public static void main(String[] args) {
         // Demonstrate constructor with this keyword
         Mobile_This m1 = new Mobile_This("Samsung");
-        m1.display();  // Output: Samsung costs 1000
+        m1.display();  // Output: Samsung costs 0
 
         // Demonstrate constructor chaining with this()
         Mobile_This m2 = new Mobile_This();

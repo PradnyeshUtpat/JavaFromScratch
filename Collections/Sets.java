@@ -105,6 +105,7 @@ public class Sets {
         // remove()
         linkedHashSet.remove(30);
 
+
         System.out.println("\nAfter removing 30:");
         System.out.println(linkedHashSet);
 

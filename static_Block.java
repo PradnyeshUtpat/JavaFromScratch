@@ -12,6 +12,7 @@ class Mobile{
 	Mobile() {
 		brand="";
 		price=200;
+		// name = "smartphone"; -> this will overwrite the static block
 		System.out.println("in constructor");
 	}
 	

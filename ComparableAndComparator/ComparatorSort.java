@@ -3,13 +3,13 @@ import java.util.*;
 class ascending implements Comparator<Integer>{
     @Override
     public int compare(Integer a, Integer b){
-        return a - b; // for ascending order
+        return Integer.compare(a,b); // for ascending order
     }
 }
 class descending implements Comparator<Integer>{
     @Override
     public int compare(Integer a, Integer b){
-        return a-b;
+        return b - a;
     }
 }
 class sizeComparatoraAsc implements Comparator<String>{
@@ -18,6 +18,7 @@ class sizeComparatoraAsc implements Comparator<String>{
         return a.length() - b.length();
     }
 }
+
 public class ComparatorSort {
     public static void main(String[] args) {
         List<Integer> list = new ArrayList<>();
@@ -39,7 +40,16 @@ public class ComparatorSort {
         for(String s: list2){
             System.out.print(s + " ");
         }
+
         System.out.println();
+        Collections.sort(list2);
+        for(String s: list2){
+            System.out.print(s + " ");
+        }
+        System.out.println();
+
+
+
         System.out.println("Lambda expression for sorting in ascending order");
         list2.sort((a,b) -> a.length() - b.length());
         Comparator<String> comp = Comparator.comparing(String::length);

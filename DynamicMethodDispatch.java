@@ -20,7 +20,7 @@ class Outer
 
 class Inner1 extends Outer
 {
-    @Override
+
     public void show()
     {
         System.out.println("in B show");

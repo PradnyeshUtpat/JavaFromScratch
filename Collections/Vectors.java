@@ -11,7 +11,7 @@ public class Vectors {
             System.out.print(i + " ");
         }
         System.out.println();
-        Vector<Integer> vector2 = new Vector<>(2,4);
+        Vector<Integer> vector2 = new Vector<>(2);
         vector2.add(1);
         vector2.add(2);
         System.out.println(vector2.size() + " " + vector2.capacity());

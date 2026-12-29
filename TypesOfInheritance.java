@@ -29,7 +29,7 @@ class Calc2
 }
 
 
-class AdvCalc2 extends Calc
+class AdvCalc2 extends Calc2
 {
     public int multi(int n1, int n2)
     {

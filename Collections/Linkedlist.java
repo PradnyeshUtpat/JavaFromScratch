@@ -42,5 +42,10 @@ public class Linkedlist {
         for(String s: list2){
             System.out.print(s + " ");
         }
+        list.sort(Comparator.reverseOrder());
+        for(Integer i: list){
+            System.out.print(i + " ");
+        }
+
     }
 }

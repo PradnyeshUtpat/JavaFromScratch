@@ -44,6 +44,8 @@ public class Arraylist {
         list2.add(2);
         list2.add(3);
         list2.add(4);
+        list2.addFirst(5);
+        list2.removeIf(i -> i%2==0);
         List<Integer> list3 = List.of(5,6);
         list2.addAll(list3);
         list2.removeAll(list3);

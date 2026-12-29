@@ -43,11 +43,13 @@ public class ComparatorClassSort {
         Comparator<Student2> comp2 = Comparator.comparing(Student2::getCgpa);
         Comparator<Student2> comp3 = Comparator.comparing(Student2::getCgpa).reversed().thenComparing(Student2::getName);  
         // This will sort the Student2s based on their CGPA in descending order. If two Student2s have the same CGPA, then they will be sorted based on their name in ascending order.      
+
         Student2s.sort(comp2);
         for(Student2 s: Student2s){
             System.out.println(s.getName() + " " + s.getCgpa());
         }
         System.out.println("Sorting in descending order");
+
         Student2s.sort(comp3);
         for(Student2 s: Student2s){
             System.out.println(s.getName() + " " + s.getCgpa());
