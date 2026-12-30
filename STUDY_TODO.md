@@ -113,7 +113,11 @@ Phase-wise checklist based on [Learning_Flow.md](Learning_Flow.md). Change `- [ 
 - [ ] [StreamsAPI/StreamFilter.java](StreamsAPI/StreamFilter.java)
 - [ ] [StreamsAPI/StreamClassFilter.java](StreamsAPI/StreamClassFilter.java)
 - [ ] [StreamsAPI/StreamsMap.java](StreamsAPI/StreamsMap.java)
+- [ ] [StreamsAPI/Map_FlatMap_MapTo.java](StreamsAPI/Map_FlatMap_MapTo.java)
 - [ ] [StreamsAPI/StreamsCollect.java](StreamsAPI/StreamsCollect.java)
+- [ ] [StreamsAPI/Coach.java](StreamsAPI/Coach.java)
+- [ ] [StreamsAPI/Train.java](StreamsAPI/Train.java)
+- [ ] [StreamsAPI/StreamsPlayGround.java](StreamsAPI/StreamsPlayGround.java)
 
 ## Phase 13: Capstone / Practice Project (`Project/QuizService/`)
 - [ ] [Project/QuizService/Main.java](Project/QuizService/Main.java)

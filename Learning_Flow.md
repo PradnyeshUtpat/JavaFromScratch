@@ -124,7 +124,11 @@ Modern Java features for functional-style operations on streams of elements.
 85. `StreamsAPI/StreamFilter.java`
 86. `StreamsAPI/StreamClassFilter.java`
 87. `StreamsAPI/StreamsMap.java`
-88. `StreamsAPI/StreamsCollect.java`
+88. `StreamsAPI/Map_FlatMap_MapTo.java`
+89. `StreamsAPI/StreamsCollect.java`
+90. `StreamsAPI/Coach.java` (Helper model class for `StreamsPlayGround.java`)
+91. `StreamsAPI/Train.java` (Helper model class with `Optional<Coach>` for `StreamsPlayGround.java`)
+92. `StreamsAPI/StreamsPlayGround.java`
 
 ### **Phase 13: Capstone / Practice Project**
-89. Finish by reviewing the code in the `Project/QuizService/` directory to see how multiple concepts are tied together.
+93. Finish by reviewing the code in the `Project/QuizService/` directory to see how multiple concepts are tied together.
